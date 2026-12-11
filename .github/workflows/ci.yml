@@ -1,0 +1,33 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: python -m pip install -e ".[dev,web]"
+      - name: Test (offline, no network)
+        run: python -m pytest -vv
+      - name: Smoke test the CLI
+        run: |
+          costwatch demo --no-colour
+          costwatch demo --format html --out out/report.html
+          costwatch demo --format json --out out/report.json
+          costwatch demo --fail-on critical || test $? -eq 1
+          costwatch generate --format aws --out out/aws.csv
+          costwatch scan out/aws.csv --budget 4000 --format md --out out/aws.md
+          costwatch scan examples/gcp-billing-export-sample.csv examples/aws-cur-sample.csv --budget 9000
+          costwatch backtest examples/focus-sample.csv
+          test -s out/report.html && test -s out/aws.md
+          python -c "import json; d=json.load(open('out/report.json')); assert d['summary']['incidents'] == 3, d['summary']"

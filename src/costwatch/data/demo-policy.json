@@ -1,0 +1,8 @@
+{
+  "rules": [
+    {"name": "Vertex AI hourly cap", "provider": "gcp", "service": "Vertex AI", "max_hourly": 50, "action": "pause_service"},
+    {"name": "EC2 daily cap", "provider": "aws", "service": "Amazon EC2", "max_daily": 150, "action": "stop_instances"},
+    {"name": "Bedrock month cap", "provider": "aws", "service": "Amazon Bedrock", "max_month_forecast": 1500, "action": "block_model_access"},
+    {"name": "GCP project month cap", "provider": "gcp", "max_month_forecast": 6000, "action": "spend_cap"}
+  ]
+}

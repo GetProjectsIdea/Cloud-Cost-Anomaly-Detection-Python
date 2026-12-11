@@ -1,0 +1,121 @@
+usage_start_time,project.id,service.description,cost,currency,credits_amount
+2026-11-01 00:00:00 UTC,student-ml-prod,BigQuery,12.237290,USD,0
+2026-11-01 00:00:00 UTC,student-ml-prod,Cloud Storage,7.745078,USD,0
+2026-11-01 00:00:00 UTC,student-ml-prod,Compute Engine,34.262655,USD,0
+2026-11-01 00:00:00 UTC,student-ml-prod,Vertex AI,58.226513,USD,0
+2026-11-02 00:00:00 UTC,student-ml-prod,BigQuery,15.640508,USD,0
+2026-11-02 00:00:00 UTC,student-ml-prod,Cloud Storage,9.699709,USD,0
+2026-11-02 00:00:00 UTC,student-ml-prod,Compute Engine,43.723473,USD,0
+2026-11-02 00:00:00 UTC,student-ml-prod,Vertex AI,72.291026,USD,0
+2026-11-03 00:00:00 UTC,student-ml-prod,BigQuery,15.186348,USD,0
+2026-11-03 00:00:00 UTC,student-ml-prod,Cloud Storage,9.720105,USD,0
+2026-11-03 00:00:00 UTC,student-ml-prod,Compute Engine,43.355422,USD,0
+2026-11-03 00:00:00 UTC,student-ml-prod,Vertex AI,72.249309,USD,0
+2026-11-04 00:00:00 UTC,student-ml-prod,BigQuery,15.625691,USD,0
+2026-11-04 00:00:00 UTC,student-ml-prod,Cloud Storage,9.637861,USD,0
+2026-11-04 00:00:00 UTC,student-ml-prod,Compute Engine,42.568140,USD,0
+2026-11-04 00:00:00 UTC,student-ml-prod,Vertex AI,72.787072,USD,0
+2026-11-05 00:00:00 UTC,student-ml-prod,BigQuery,15.238842,USD,0
+2026-11-05 00:00:00 UTC,student-ml-prod,Cloud Storage,9.623147,USD,0
+2026-11-05 00:00:00 UTC,student-ml-prod,Compute Engine,42.943715,USD,0
+2026-11-05 00:00:00 UTC,student-ml-prod,Vertex AI,71.177779,USD,0
+2026-11-06 00:00:00 UTC,student-ml-prod,BigQuery,15.349783,USD,0
+2026-11-06 00:00:00 UTC,student-ml-prod,Cloud Storage,9.568454,USD,0
+2026-11-06 00:00:00 UTC,student-ml-prod,Compute Engine,42.692641,USD,0
+2026-11-06 00:00:00 UTC,student-ml-prod,Vertex AI,72.969644,USD,0
+2026-11-07 00:00:00 UTC,student-ml-prod,BigQuery,12.098851,USD,0
+2026-11-07 00:00:00 UTC,student-ml-prod,Cloud Storage,7.669012,USD,0
+2026-11-07 00:00:00 UTC,student-ml-prod,Compute Engine,34.440810,USD,0
+2026-11-07 00:00:00 UTC,student-ml-prod,Vertex AI,57.267618,USD,0
+2026-11-08 00:00:00 UTC,student-ml-prod,BigQuery,12.023519,USD,0
+2026-11-08 00:00:00 UTC,student-ml-prod,Cloud Storage,7.630191,USD,0
+2026-11-08 00:00:00 UTC,student-ml-prod,Compute Engine,34.114701,USD,0
+2026-11-08 00:00:00 UTC,student-ml-prod,Vertex AI,58.198037,USD,0
+2026-11-09 00:00:00 UTC,student-ml-prod,BigQuery,14.972383,USD,0
+2026-11-09 00:00:00 UTC,student-ml-prod,Cloud Storage,9.322459,USD,0
+2026-11-09 00:00:00 UTC,student-ml-prod,Compute Engine,42.976686,USD,0
+2026-11-09 00:00:00 UTC,student-ml-prod,Vertex AI,72.196334,USD,0
+2026-11-10 00:00:00 UTC,student-ml-prod,BigQuery,14.943952,USD,0
+2026-11-10 00:00:00 UTC,student-ml-prod,Cloud Storage,9.416438,USD,0
+2026-11-10 00:00:00 UTC,student-ml-prod,Compute Engine,43.622004,USD,0
+2026-11-10 00:00:00 UTC,student-ml-prod,Vertex AI,72.512192,USD,0
+2026-11-11 00:00:00 UTC,student-ml-prod,BigQuery,15.679368,USD,0
+2026-11-11 00:00:00 UTC,student-ml-prod,Cloud Storage,9.522092,USD,0
+2026-11-11 00:00:00 UTC,student-ml-prod,Compute Engine,43.446965,USD,0
+2026-11-11 00:00:00 UTC,student-ml-prod,Vertex AI,72.568525,USD,0
+2026-11-12 00:00:00 UTC,student-ml-prod,BigQuery,15.184000,USD,0
+2026-11-12 00:00:00 UTC,student-ml-prod,Cloud Storage,9.414816,USD,0
+2026-11-12 00:00:00 UTC,student-ml-prod,Compute Engine,42.874388,USD,0
+2026-11-12 00:00:00 UTC,student-ml-prod,Vertex AI,70.997062,USD,0
+2026-11-13 00:00:00 UTC,student-ml-prod,BigQuery,15.285131,USD,0
+2026-11-13 00:00:00 UTC,student-ml-prod,Cloud Storage,9.525878,USD,0
+2026-11-13 00:00:00 UTC,student-ml-prod,Compute Engine,42.743472,USD,0
+2026-11-13 00:00:00 UTC,student-ml-prod,Vertex AI,71.599922,USD,0
+2026-11-14 00:00:00 UTC,student-ml-prod,BigQuery,12.270709,USD,0
+2026-11-14 00:00:00 UTC,student-ml-prod,Cloud Storage,7.679968,USD,0
+2026-11-14 00:00:00 UTC,student-ml-prod,Compute Engine,34.176316,USD,0
+2026-11-14 00:00:00 UTC,student-ml-prod,Vertex AI,58.141020,USD,0
+2026-11-15 00:00:00 UTC,student-ml-prod,BigQuery,12.352706,USD,0
+2026-11-15 00:00:00 UTC,student-ml-prod,Cloud Storage,7.543815,USD,0
+2026-11-15 00:00:00 UTC,student-ml-prod,Compute Engine,35.043255,USD,0
+2026-11-15 00:00:00 UTC,student-ml-prod,Vertex AI,57.816352,USD,0
+2026-11-16 00:00:00 UTC,student-ml-prod,BigQuery,15.285163,USD,0
+2026-11-16 00:00:00 UTC,student-ml-prod,Cloud Storage,9.690812,USD,0
+2026-11-16 00:00:00 UTC,student-ml-prod,Compute Engine,43.275027,USD,0
+2026-11-16 00:00:00 UTC,student-ml-prod,Vertex AI,70.324175,USD,0
+2026-11-17 00:00:00 UTC,student-ml-prod,BigQuery,15.160279,USD,0
+2026-11-17 00:00:00 UTC,student-ml-prod,Cloud Storage,9.748556,USD,0
+2026-11-17 00:00:00 UTC,student-ml-prod,Compute Engine,43.463588,USD,0
+2026-11-17 00:00:00 UTC,student-ml-prod,Vertex AI,70.695624,USD,0
+2026-11-18 00:00:00 UTC,student-ml-prod,BigQuery,14.987787,USD,0
+2026-11-18 00:00:00 UTC,student-ml-prod,Cloud Storage,9.723602,USD,0
+2026-11-18 00:00:00 UTC,student-ml-prod,Compute Engine,43.389874,USD,0
+2026-11-18 00:00:00 UTC,student-ml-prod,Vertex AI,70.920327,USD,0
+2026-11-19 00:00:00 UTC,student-ml-prod,BigQuery,15.413974,USD,0
+2026-11-19 00:00:00 UTC,student-ml-prod,Cloud Storage,9.701992,USD,0
+2026-11-19 00:00:00 UTC,student-ml-prod,Compute Engine,43.299883,USD,0
+2026-11-19 00:00:00 UTC,student-ml-prod,Vertex AI,70.612473,USD,0
+2026-11-20 00:00:00 UTC,student-ml-prod,BigQuery,15.676489,USD,0
+2026-11-20 00:00:00 UTC,student-ml-prod,Cloud Storage,9.532079,USD,0
+2026-11-20 00:00:00 UTC,student-ml-prod,Compute Engine,43.875607,USD,0
+2026-11-20 00:00:00 UTC,student-ml-prod,Vertex AI,72.783817,USD,0
+2026-11-21 00:00:00 UTC,student-ml-prod,BigQuery,12.164647,USD,0
+2026-11-21 00:00:00 UTC,student-ml-prod,Cloud Storage,7.606911,USD,0
+2026-11-21 00:00:00 UTC,student-ml-prod,Compute Engine,34.638414,USD,0
+2026-11-21 00:00:00 UTC,student-ml-prod,Vertex AI,58.233295,USD,0
+2026-11-22 00:00:00 UTC,student-ml-prod,BigQuery,11.906424,USD,0
+2026-11-22 00:00:00 UTC,student-ml-prod,Cloud Storage,7.913891,USD,0
+2026-11-22 00:00:00 UTC,student-ml-prod,Compute Engine,34.528805,USD,0
+2026-11-22 00:00:00 UTC,student-ml-prod,Vertex AI,56.431106,USD,0
+2026-11-23 00:00:00 UTC,student-ml-prod,BigQuery,15.239501,USD,0
+2026-11-23 00:00:00 UTC,student-ml-prod,Cloud Storage,9.801138,USD,0
+2026-11-23 00:00:00 UTC,student-ml-prod,Compute Engine,43.644018,USD,0
+2026-11-23 00:00:00 UTC,student-ml-prod,Vertex AI,72.659540,USD,0
+2026-11-24 00:00:00 UTC,student-ml-prod,BigQuery,15.308586,USD,0
+2026-11-24 00:00:00 UTC,student-ml-prod,Cloud Storage,9.705073,USD,0
+2026-11-24 00:00:00 UTC,student-ml-prod,Compute Engine,43.100246,USD,0
+2026-11-24 00:00:00 UTC,student-ml-prod,Vertex AI,72.764705,USD,0
+2026-11-25 00:00:00 UTC,student-ml-prod,BigQuery,15.216369,USD,0
+2026-11-25 00:00:00 UTC,student-ml-prod,Cloud Storage,9.619358,USD,0
+2026-11-25 00:00:00 UTC,student-ml-prod,Compute Engine,43.246407,USD,0
+2026-11-25 00:00:00 UTC,student-ml-prod,Vertex AI,70.046786,USD,0
+2026-11-26 00:00:00 UTC,student-ml-prod,BigQuery,15.396807,USD,0
+2026-11-26 00:00:00 UTC,student-ml-prod,Cloud Storage,9.836168,USD,0
+2026-11-26 00:00:00 UTC,student-ml-prod,Compute Engine,42.509475,USD,0
+2026-11-26 00:00:00 UTC,student-ml-prod,Vertex AI,2433.272543,USD,0
+2026-11-27 00:00:00 UTC,student-ml-prod,BigQuery,15.503404,USD,0
+2026-11-27 00:00:00 UTC,student-ml-prod,Cloud Storage,9.759823,USD,0
+2026-11-27 00:00:00 UTC,student-ml-prod,Compute Engine,43.167694,USD,0
+2026-11-27 00:00:00 UTC,student-ml-prod,Vertex AI,71.278414,USD,0
+2026-11-28 00:00:00 UTC,student-ml-prod,BigQuery,12.089471,USD,0
+2026-11-28 00:00:00 UTC,student-ml-prod,Cloud Storage,7.703355,USD,0
+2026-11-28 00:00:00 UTC,student-ml-prod,Compute Engine,34.224886,USD,0
+2026-11-28 00:00:00 UTC,student-ml-prod,Vertex AI,57.652540,USD,0
+2026-11-29 00:00:00 UTC,student-ml-prod,BigQuery,12.362130,USD,0
+2026-11-29 00:00:00 UTC,student-ml-prod,Cloud Storage,7.611290,USD,0
+2026-11-29 00:00:00 UTC,student-ml-prod,Compute Engine,34.752765,USD,0
+2026-11-29 00:00:00 UTC,student-ml-prod,Vertex AI,57.451809,USD,0
+2026-11-30 00:00:00 UTC,student-ml-prod,BigQuery,15.329834,USD,0
+2026-11-30 00:00:00 UTC,student-ml-prod,Cloud Storage,9.604997,USD,0
+2026-11-30 00:00:00 UTC,student-ml-prod,Compute Engine,43.790720,USD,0
+2026-11-30 00:00:00 UTC,student-ml-prod,Vertex AI,72.673420,USD,0

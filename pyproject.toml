@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "costwatch"
+version = "1.0.0"
+description = "Cloud cost anomaly detection in Python: find runaway GCP and AWS spend in billing exports with z-score, MAD and EWMA detectors, forecast the month against a budget and plan dry-run spend caps."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Pardeep Patel" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["cloud cost anomaly detection", "finops", "gcp billing", "aws cost and usage report", "focus", "anomaly detection", "ewma", "budget alerts"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: System :: Monitoring",
+  "Topic :: Office/Business :: Financial",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+web = ["flask>=3.0"]
+
+[project.scripts]
+costwatch = "costwatch.cli:main"
+costwatch-web = "costwatch.web:main"
+
+[project.urls]
+Homepage = "https://github.com/GetProjectsIdea/Cloud-Cost-Anomaly-Detection-Python"
+Tutorial = "https://getprojects.org/cloud-cost-anomaly-detection-python/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+costwatch = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
